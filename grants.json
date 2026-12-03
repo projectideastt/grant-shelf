@@ -750,6 +750,36 @@
     "nextStep": "Open Source"
   },
   {
+    "id": "grantsgov-364330",
+    "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)",
+    "organization": "Advanced Research Projects Agency Energy ",
+    "category": "climate",
+    "match": 59,
+    "deadline": "02/02/2027",
+    "currency": "USD",
+    "minFunding": 0.0,
+    "maxFunding": 0.0,
+    "risk": "High",
+    "effort": "High",
+    "readiness": 45,
+    "status": "Live Source",
+    "sourceUrl": "https://www.grants.gov/search-results-detail/364330",
+    "badges": [
+      "Live Source",
+      "Verify Eligibility",
+      "Check Official Link"
+    ],
+    "requirements": [
+      "Review official opportunity page",
+      "Confirm Trinidad and Tobago / Caribbean eligibility",
+      "Check applicant type requirements",
+      "Verify deadline, funding amount, and reporting terms"
+    ],
+    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
+    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
+    "nextStep": "Open Source"
+  },
+  {
     "id": "grantsgov-357421",
     "title": "Full-Scale Hybrid Effectiveness-Implementation Trials for Mental Health Interventions (R01 - Clinical Trial Required)",
     "organization": "National Institutes of Health",
@@ -1950,36 +1980,6 @@
     "nextStep": "Open Source"
   },
   {
-    "id": "grantsgov-359225",
-    "title": "EDA FY25 Disaster Supplemental",
-    "organization": "Economic Development Administration",
-    "category": "climate",
-    "match": 55,
-    "deadline": "Check source",
-    "currency": "USD",
-    "minFunding": 0.0,
-    "maxFunding": 0.0,
-    "risk": "Medium",
-    "effort": "Medium",
-    "readiness": 62,
-    "status": "Live Source",
-    "sourceUrl": "https://www.grants.gov/search-results-detail/359225",
-    "badges": [
-      "Live Source",
-      "Verify Eligibility",
-      "Check Official Link"
-    ],
-    "requirements": [
-      "Review official opportunity page",
-      "Confirm Trinidad and Tobago / Caribbean eligibility",
-      "Check applicant type requirements",
-      "Verify deadline, funding amount, and reporting terms"
-    ],
-    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
-    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
-    "nextStep": "Open Source"
-  },
-  {
     "id": "grantsgov-347414",
     "title": "FY 2023 Disaster Supplemental",
     "organization": "Economic Development Administration",
@@ -2853,7 +2853,7 @@
     "id": "grantsgov-325599",
     "title": "U.S. Embassy Praia Ambassador&rsquo;s Special Self-Help (SSH) Program",
     "organization": "U.S. Mission to Cape Verde",
-    "category": "culture",
+    "category": "climate",
     "match": 55,
     "deadline": "Check source",
     "currency": "USD",
@@ -3014,6 +3014,36 @@
     "readiness": 45,
     "status": "Live Source",
     "sourceUrl": "https://www.grants.gov/search-results-detail/364278",
+    "badges": [
+      "Live Source",
+      "Verify Eligibility",
+      "Check Official Link"
+    ],
+    "requirements": [
+      "Review official opportunity page",
+      "Confirm Trinidad and Tobago / Caribbean eligibility",
+      "Check applicant type requirements",
+      "Verify deadline, funding amount, and reporting terms"
+    ],
+    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
+    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
+    "nextStep": "Open Source"
+  },
+  {
+    "id": "grantsgov-364331",
+    "title": "testing the grant submission process from start to finish",
+    "organization": "National Endowment for the Arts",
+    "category": "culture",
+    "match": 55,
+    "deadline": "02/28/2027",
+    "currency": "USD",
+    "minFunding": 0.0,
+    "maxFunding": 0.0,
+    "risk": "Medium",
+    "effort": "Medium",
+    "readiness": 62,
+    "status": "Live Source",
+    "sourceUrl": "https://www.grants.gov/search-results-detail/364331",
     "badges": [
       "Live Source",
       "Verify Eligibility",
