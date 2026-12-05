@@ -1860,36 +1860,6 @@
     "nextStep": "Open Source"
   },
   {
-    "id": "grantsgov-348375",
-    "title": "Centers of Research Excellence in Science and Technology (CREST)",
-    "organization": "U.S. National Science Foundation",
-    "category": "digital",
-    "match": 55,
-    "deadline": "12/04/2026",
-    "currency": "USD",
-    "minFunding": 0.0,
-    "maxFunding": 0.0,
-    "risk": "High",
-    "effort": "High",
-    "readiness": 45,
-    "status": "Live Source",
-    "sourceUrl": "https://www.grants.gov/search-results-detail/348375",
-    "badges": [
-      "Live Source",
-      "Verify Eligibility",
-      "Check Official Link"
-    ],
-    "requirements": [
-      "Review official opportunity page",
-      "Confirm Trinidad and Tobago / Caribbean eligibility",
-      "Check applicant type requirements",
-      "Verify deadline, funding amount, and reporting terms"
-    ],
-    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
-    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
-    "nextStep": "Open Source"
-  },
-  {
     "id": "grantsgov-364236",
     "title": "Cooperative Agreement for affiliated Partner with Hawai-Pacific Islands (HPI) Cooperative Ecosystem Studies Unit",
     "organization": "Geological Survey",
@@ -2793,7 +2763,7 @@
     "id": "grantsgov-325599",
     "title": "U.S. Embassy Praia Ambassador&rsquo;s Special Self-Help (SSH) Program",
     "organization": "U.S. Mission to Cape Verde",
-    "category": "climate",
+    "category": "culture",
     "match": 55,
     "deadline": "Check source",
     "currency": "USD",
