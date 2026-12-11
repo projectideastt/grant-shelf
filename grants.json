@@ -755,7 +755,7 @@
     "organization": "DOT Federal Highway Administration ",
     "category": "digital",
     "match": 59,
-    "deadline": "12/28/2026",
+    "deadline": "01/25/2027",
     "currency": "USD",
     "minFunding": 0.0,
     "maxFunding": 0.0,
@@ -875,7 +875,7 @@
     "organization": "Health Resources and Services Administration",
     "category": "health",
     "match": 59,
-    "deadline": "Check source",
+    "deadline": "02/08/2027",
     "currency": "USD",
     "minFunding": 0.0,
     "maxFunding": 0.0,
@@ -944,36 +944,6 @@
     "readiness": 62,
     "status": "Live Source",
     "sourceUrl": "https://www.grants.gov/search-results-detail/355825",
-    "badges": [
-      "Live Source",
-      "Verify Eligibility",
-      "Check Official Link"
-    ],
-    "requirements": [
-      "Review official opportunity page",
-      "Confirm Trinidad and Tobago / Caribbean eligibility",
-      "Check applicant type requirements",
-      "Verify deadline, funding amount, and reporting terms"
-    ],
-    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
-    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
-    "nextStep": "Open Source"
-  },
-  {
-    "id": "grantsgov-363880",
-    "title": "Landmarks of History and Culture and Summer Institutes",
-    "organization": "National Endowment for the Humanities",
-    "category": "culture",
-    "match": 59,
-    "deadline": "12/09/2026",
-    "currency": "USD",
-    "minFunding": 0.0,
-    "maxFunding": 0.0,
-    "risk": "Medium",
-    "effort": "Medium",
-    "readiness": 62,
-    "status": "Live Source",
-    "sourceUrl": "https://www.grants.gov/search-results-detail/363880",
     "badges": [
       "Live Source",
       "Verify Eligibility",
@@ -2234,6 +2204,36 @@
     "readiness": 45,
     "status": "Live Source",
     "sourceUrl": "https://www.grants.gov/search-results-detail/364144",
+    "badges": [
+      "Live Source",
+      "Verify Eligibility",
+      "Check Official Link"
+    ],
+    "requirements": [
+      "Review official opportunity page",
+      "Confirm Trinidad and Tobago / Caribbean eligibility",
+      "Check applicant type requirements",
+      "Verify deadline, funding amount, and reporting terms"
+    ],
+    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
+    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
+    "nextStep": "Open Source"
+  },
+  {
+    "id": "grantsgov-364363",
+    "title": "NEA Grants for Arts Projects 1, FY 2028",
+    "organization": "National Endowment for the Arts",
+    "category": "culture",
+    "match": 55,
+    "deadline": "02/11/2027",
+    "currency": "USD",
+    "minFunding": 0.0,
+    "maxFunding": 0.0,
+    "risk": "Medium",
+    "effort": "Medium",
+    "readiness": 62,
+    "status": "Live Source",
+    "sourceUrl": "https://www.grants.gov/search-results-detail/364363",
     "badges": [
       "Live Source",
       "Verify Eligibility",
