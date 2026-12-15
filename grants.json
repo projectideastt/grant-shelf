@@ -600,6 +600,36 @@
     "nextStep": "Open Source"
   },
   {
+    "id": "grantsgov-364393",
+    "title": "Cultural Property Agreement Implementation Grants",
+    "organization": "Bureau Of Educational and Cultural Affairs",
+    "category": "youth",
+    "match": 59,
+    "deadline": "02/25/2027",
+    "currency": "USD",
+    "minFunding": 0.0,
+    "maxFunding": 0.0,
+    "risk": "Medium",
+    "effort": "Medium",
+    "readiness": 62,
+    "status": "Live Source",
+    "sourceUrl": "https://www.grants.gov/search-results-detail/364393",
+    "badges": [
+      "Live Source",
+      "Verify Eligibility",
+      "Check Official Link"
+    ],
+    "requirements": [
+      "Review official opportunity page",
+      "Confirm Trinidad and Tobago / Caribbean eligibility",
+      "Check applicant type requirements",
+      "Verify deadline, funding amount, and reporting terms"
+    ],
+    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
+    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
+    "nextStep": "Open Source"
+  },
+  {
     "id": "grantsgov-348830",
     "title": "DoW&rsquo;s Energy, Installations, and Environment Innovation Partners Programs",
     "organization": "Washington Headquarters Services",
@@ -2793,7 +2823,7 @@
     "id": "grantsgov-325599",
     "title": "U.S. Embassy Praia Ambassador&rsquo;s Special Self-Help (SSH) Program",
     "organization": "U.S. Mission to Cape Verde",
-    "category": "culture",
+    "category": "climate",
     "match": 55,
     "deadline": "Check source",
     "currency": "USD",
