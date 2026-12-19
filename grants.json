@@ -750,36 +750,6 @@
     "nextStep": "Open Source"
   },
   {
-    "id": "grantsgov-364440",
-    "title": "Fire Science Innovations through Research and Education (FIRE)",
-    "organization": "U.S. National Science Foundation",
-    "category": "youth",
-    "match": 59,
-    "deadline": "Check source",
-    "currency": "USD",
-    "minFunding": 0.0,
-    "maxFunding": 0.0,
-    "risk": "High",
-    "effort": "High",
-    "readiness": 45,
-    "status": "Live Source",
-    "sourceUrl": "https://www.grants.gov/search-results-detail/364440",
-    "badges": [
-      "Live Source",
-      "Verify Eligibility",
-      "Check Official Link"
-    ],
-    "requirements": [
-      "Review official opportunity page",
-      "Confirm Trinidad and Tobago / Caribbean eligibility",
-      "Check applicant type requirements",
-      "Verify deadline, funding amount, and reporting terms"
-    ],
-    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
-    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
-    "nextStep": "Open Source"
-  },
-  {
     "id": "grantsgov-364263",
     "title": "Fiscal Year 2026 Great American Digital Corridors (GADC) Program",
     "organization": "DOT Federal Highway Administration ",
@@ -2040,6 +2010,36 @@
     "nextStep": "Open Source"
   },
   {
+    "id": "grantsgov-347414",
+    "title": "FY 2023 Disaster Supplemental",
+    "organization": "Economic Development Administration",
+    "category": "climate",
+    "match": 55,
+    "deadline": "Check source",
+    "currency": "USD",
+    "minFunding": 0.0,
+    "maxFunding": 0.0,
+    "risk": "Medium",
+    "effort": "Medium",
+    "readiness": 62,
+    "status": "Live Source",
+    "sourceUrl": "https://www.grants.gov/search-results-detail/347414",
+    "badges": [
+      "Live Source",
+      "Verify Eligibility",
+      "Check Official Link"
+    ],
+    "requirements": [
+      "Review official opportunity page",
+      "Confirm Trinidad and Tobago / Caribbean eligibility",
+      "Check applicant type requirements",
+      "Verify deadline, funding amount, and reporting terms"
+    ],
+    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
+    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
+    "nextStep": "Open Source"
+  },
+  {
     "id": "grantsgov-364142",
     "title": "FY 2026 - 2028 Broad Agency Announcement (BAA), National Ocean Service",
     "organization": "DOC NOAA - ERA Production",
@@ -2070,12 +2070,12 @@
     "nextStep": "Open Source"
   },
   {
-    "id": "grantsgov-364130",
-    "title": "FY 2027 - 2029 Broad Agency Announcement (BAA), Oceanic and Atmospheric Research (OAR)",
-    "organization": "DOC NOAA - ERA Production",
+    "id": "grantsgov-364322",
+    "title": "FY 2027 National Infrastructure Investments",
+    "organization": "Office of the Secretary - Policy",
     "category": "caribbean",
     "match": 55,
-    "deadline": "09/30/2029",
+    "deadline": "02/28/2027",
     "currency": "USD",
     "minFunding": 0.0,
     "maxFunding": 0.0,
@@ -2083,7 +2083,7 @@
     "effort": "High",
     "readiness": 45,
     "status": "Live Source",
-    "sourceUrl": "https://www.grants.gov/search-results-detail/364130",
+    "sourceUrl": "https://www.grants.gov/search-results-detail/364322",
     "badges": [
       "Live Source",
       "Verify Eligibility",
@@ -2234,6 +2234,36 @@
     "readiness": 62,
     "status": "Live Source",
     "sourceUrl": "https://www.grants.gov/search-results-detail/363519",
+    "badges": [
+      "Live Source",
+      "Verify Eligibility",
+      "Check Official Link"
+    ],
+    "requirements": [
+      "Review official opportunity page",
+      "Confirm Trinidad and Tobago / Caribbean eligibility",
+      "Check applicant type requirements",
+      "Verify deadline, funding amount, and reporting terms"
+    ],
+    "why": "Pulled from a public grants database. Grant Shelf estimated relevance from title and agency metadata.",
+    "caution": "Live data requires verification. Confirm eligibility, applicant type, deadline, and funding terms on the official source before acting.",
+    "nextStep": "Open Source"
+  },
+  {
+    "id": "grantsgov-332894",
+    "title": "LPS Qubit Collaboratory (LQC)",
+    "organization": "Dept of the Army -- Materiel Command",
+    "category": "digital",
+    "match": 55,
+    "deadline": "04/30/2027",
+    "currency": "USD",
+    "minFunding": 0.0,
+    "maxFunding": 0.0,
+    "risk": "Medium",
+    "effort": "Medium",
+    "readiness": 62,
+    "status": "Live Source",
+    "sourceUrl": "https://www.grants.gov/search-results-detail/332894",
     "badges": [
       "Live Source",
       "Verify Eligibility",
